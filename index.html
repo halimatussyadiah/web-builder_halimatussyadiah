@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Petalune — Where Petals Meet Moonlight</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://kit.fontawesome.com/58df1b123d.js" crossorigin="anonymous" defer></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-inner container"> 
+            <div class="logo"><span class="logo-text">Petalune</span></div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collection">Collections</a></li>
+                <li><a href="#tabs">Info</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a class="btn small" id="order-now-btn">Order Now (24/7)</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Petalune</h1>
+            <p class="tagline">Where Petals Meet Their Moonlight</p>
+
+            <p class="hero-sub">
+                Handcrafted bouquets, deliveries fresh & on time.
+            </p>
+
+            <div class="hero-ctas">
+                <a href="#collection" class="btn">Explore Collections</a>
+                <a class="btn outline" id="hero-order">Order 24/7</a>
+            </div>
+
+            <div class="night-note">
+                <i class="fa-solid fa-moon">— Brighten someone’s night; order any hour, day or night.</i> 
+            </div>
+        </div>
+    </header>
+
+    <section id="collection" class="collection">
+        <div class="container collection-layout">
+            
+            <aside class="collection-sidebar">
+                <div class="sidebar-info">
+                    <h4>Petalune</h4>
+                    <p>Curated arrangements, locally crafted in Jakarta.</p>
+                </div>
+                
+                <nav class="category-nav">
+                    <ul>
+                        <li><a href="#" class="active">All Bouquets</a></li>
+                        <li><a href="#">Mixed Blooms</a></li>
+                        <li><a href="#">Mono Stems</a></li>
+                    </ul>
+                </nav>
+
+                <div class="sidebar-contact">
+                    <strong><i class="fa-solid fa-phone"></i> 0812-3456-7890</strong>
+                    <p>Grand Ave, Jakarta, ID</p>
+                    <div class="links">
+                        <a href="#">Delivery</a>
+                        <a href="#">About Us</a>
+                        <a href="#">Contact</a>
+                    </div>
+                </div>
+            </aside>
+
+            <div class="collection-content">
+                <div class="elegant-banner">
+                    <p>Elegant Bouquets, Locally Crafted in Jakarta</p>
+                </div>
+
+                <h3 class="new-arrivals-title">New Arrivals</h3>
+
+                <div class="product-grid">
+                    
+                    <article class="product-card">
+                        <img src="White Whisper.jpg" alt="White Whisper Bouquet">
+                        <div class="product-details">
+                            <h4>White Whisper</h4>
+                            <p class="price">RP 89.000,00</p>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="Red Reverie.jpg" alt="Red Reverie Bouquet">
+                        <div class="product-details">
+                            <h4>Red Reverie</h4>
+                            <p class="price">Rp 170.000,00</p>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="Tulip Carnival.jpg" alt="Tulip Carnival Bouquet">
+                        <div class="product-details">
+                            <h4>Tulip Carnival</h4>
+                            <p class="price">Rp 165.000,00</p>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="Blush Serenity.jpg" alt="Blush Serenity Bouquet">
+                        <div class="product-details">
+                            <h4>Blush Serenity</h4>
+                            <p class="price">Rp 170.000,00</p>
+                        </div>
+                    </article>
+
+                      <article class="product-card">
+                        <img src="Mixed Mini Blooms.jpg" alt="MIxed Mini Blooms">
+                        <div class="product-details">
+                            <h4>Mixed Mini Blooms</h4>
+                            <p class="price">Rp 80.000,00</p>
+                        </div>
+                    </article>
+
+                     <article class="product-card">
+                        <img src="Mixed Nature Blooms.jpg" alt="Mixed Nature Blooms">
+                        <div class="product-details">
+                            <h4>Mixed Nature Blooms</h4>
+                            <p class="price">Rp 110.000,00</p>
+                        </div>
+                    </article>
+
+                     <article class="product-card">
+                        <img src="Mixed Seasonal Flower.jpg" alt="Mixed Seasonal Blooms">
+                        <div class="product-details">
+                            <h4>Mixed Seasonal Blooms</h4>
+                            <p class="price">Rp 128.000,00</p>
+                        </div>
+                    </article>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tabs" class="tabs-section">
+        <div class="container">
+            <h2>Information</h2>
+
+            <div class="tab-container">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="delivery">Delivery</button>
+                    <button class="tab-btn" data-tab="payment">Payment</button>
+                    <button class="tab-btn" data-tab="schedule">Scheduling</button>
+                </div>
+                <div class="tab-content active" id="delivery">
+                    <div class="card-grid">
+                        <div class="info-card"><h4>24/7 Ordering</h4><p>Order anytime — day or night.</p></div>
+                        <div class="info-card"><h4>Express Delivery</h4><p>Arrives within 3 hours.</p></div>
+                        <div class="info-card"><h4>Night Delivery</h4><p>9 PM – 2 AM premium handling.</p></div>
+                        <div class="info-card"><h4>Pickup Options</h4><p>Boutique or curbside pickup.</p></div>
+                    </div>
+                </div>
+                <div class="tab-content" id="payment">
+                    <div class="card-grid">
+                        <div class="info-card"><h4>QRIS</h4><p>Universal QR payment.</p></div>
+                        <div class="info-card"><h4>Bank Transfer</h4><p>BCA • Mandiri • BNI.</p></div>
+                        <div class="info-card"><h4>E-Wallets</h4><p>OVO • DANA • ShopeePay.</p></div>
+                        <div class="info-card"><h4>Night Payment Link</h4><p>Secure WA/SMS payment link.</p></div>
+                    </div>
+                </div>
+                <div class="tab-content" id="schedule">
+                    <div class="card-grid">
+                        <div class="info-card"><h4>Same-Day</h4><p>Order before 3 PM.</p></div>
+                        <div class="info-card"><h4>Custom</h4><p>1–2 days for premium.</p></div>
+                        <div class="info-card"><h4>Night Orders</h4><p>Depending on florist.</p></div>
+                        <div class="info-card"><h4>Arrival Confirmation</h4><p>Within 30 minutes.</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact & Order</h2>
+            <p>Night delivery available — fresh & on time.</p>
+
+            <div class="contact-grid">
+                <div class="contact-item"><i class="fa-solid fa-phone"></i> <strong>24/7 Hotline:</strong> 0812-3456-7890</div>
+                <div class="contact-item"><i class="fa-solid fa-envelope"></i> <strong>Email:</strong> hello@petalune.com</div>
+                <div class="contact-item"><i class="fa-solid fa-location-dot"></i> <strong>Store:</strong> Jakarta</div>
+            </div>
+
+            <div class="contact-cta">
+                <a class="btn" id="contact-order">Order Now (24/7)</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div>© <span id="year"></span> Petalune — Where Petals Meet Moonlight.</div>
+        </div>
+    </footer>
+
+    <div class="modal" id="orderModal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal-dialog">
+            <button class="modal-close" id="closeModal" aria-label="Close modal">&times;</button>
+            <h3>Order Petalune — 24/7</h3>
+            <p>Isi form singkat, kami akan konfirmasi.</p>
+
+            <form id="orderForm">
+                <label>Your name<input type="text" name="name" required></label>
+                <label>Phone<input type="tel" name="phone" required></label>
+                <label>Bouquet / Notes<input type="text" name="notes"></label>
+                <label>Preferred time<input type="datetime-local" name="preferred"></label>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn">Send Order</button>
+                    <button type="button" class="btn outline" id="cancelModal">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
